@@ -1,5 +1,5 @@
 {
-  "name": "my-wallet-project",
+  "name": "bitcoin-wallet-project",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,6 +10,10 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "ethers": "^6.15.0"
+    "bip30": "^0.0.1-security",
+    "bip32": "^5.0.0",
+    "bip39": "^3.1.0",
+    "bitcoinjs-lib": "^7.0.0",
+    "tiny-secp256k1": "^2.2.4"
   }
 }
