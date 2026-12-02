@@ -1,0 +1,50 @@
+{
+  "2026 핀테크 전공/1202.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/1202.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract SimpleStorage {\r\n    uint256 private storedNumber; // 블록체인 영구 저장소에 기록될 숫자\r\n    string public message = \"Hello, Blockchain!\";\r\n\r\n    // 데이터를 변경하는 함수 (트랜잭션 발생 -> 가스비 소모)\r\n    function setNumber(uint256 _num) public {\r\n        storedNumber = _num;\r\n    }\r\n\r\n    // 데이터를 읽기만 하는 함수 (트랜잭션 없음 -> 무료, 즉시 실행)\r\n    function getNumber() public view returns (uint256) {\r\n        return storedNumber;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/1202.sol"
+      }
+    }
+  },
+  "2026 핀테크 전공/bw1202.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/bw1202.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract SimpleStorage {\r\n    uint256 private storedNumber; // 블록체인 영구 저장소에 기록될 숫자\r\n    string public message = \"Hello, Blockchain!\";\r\n\r\n    // 데이터를 변경하는 함수 (트랜잭션 발생 -> 가스비 소모)\r\n    function setNumber(uint256 _num) public {\r\n        storedNumber = _num;\r\n    }\r\n\r\n    // 데이터를 읽기만 하는 함수 (트랜잭션 없음 -> 무료, 즉시 실행)\r\n    function getNumber() public view returns (uint256) {\r\n        return storedNumber;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/bw1202.sol"
+      }
+    }
+  },
+  "2026 핀테크 전공/1202/bw1202.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/1202/bw1202.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract SimpleStorage {\r\n    uint256 private storedNumber; // 블록체인 영구 저장소에 기록될 숫자\r\n    string public message = \"Hello, Blockchain!\";\r\n\r\n    // 데이터를 변경하는 함수 (트랜잭션 발생 -> 가스비 소모)\r\n    function setNumber(uint256 _num) public {\r\n        storedNumber = _num;\r\n    }\r\n\r\n    // 데이터를 읽기만 하는 함수 (트랜잭션 없음 -> 무료, 즉시 실행)\r\n    function getNumber() public view returns (uint256) {\r\n        return storedNumber;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/1202/bw1202.sol"
+      }
+    }
+  },
+  "2026 핀테크 전공/1202/bw1.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/1202/bw1.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract SimpleStorage {\r\n    uint256 private storedNumber; // 블록체인 영구 저장소에 기록될 숫자\r\n    string public message = \"Hello, Blockchain!\";\r\n\r\n    // 데이터를 변경하는 함수 (트랜잭션 발생 -> 가스비 소모)\r\n    function setNumber(uint256 _num) public {\r\n        storedNumber = _num;\r\n    }\r\n\r\n    // 데이터를 읽기만 하는 함수 (트랜잭션 없음 -> 무료, 즉시 실행)\r\n    function getNumber() public view returns (uint256) {\r\n        return storedNumber;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/1202/bw1.sol"
+      }
+    }
+  },
+  "2026 핀테크 전공/1202/bw2.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/1202/bw2.sol": {
+        "content": "\r\n// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract SimpleToken {\r\n    string public name = \"Biwon Coin\"; // 각자 원하는 코인 이름으로 수정 가능\r\n    string public symbol = \"BiWon\";\r\n    mapping(address => uint256) public balances; // 지갑 주소별 잔액 장부\r\n\r\n    // 배포하는 순간 실행됨: 배포자에게 1,000개 지급\r\n    constructor() {\r\n        balances[msg.sender] = 1000;\r\n    }\r\n\r\n    // 다른 사람 지갑 주소(_to)로 토큰(_amount) 전송\r\n    function transfer(address _to, uint256 _amount) public {\r\n        require(balances[msg.sender] >= _amount, \"Not enough balance!\");\r\n        balances[msg.sender] -= _amount;\r\n        balances[_to] += _amount;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/1202/bw2.sol"
+      }
+    }
+  },
+  "2026 핀테크 전공/1202/bw3.sol": {
+    "__sources__": {
+      "2026 핀테크 전공/1202/bw3.sol": {
+        "content": "\r\n// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.20;\r\n\r\ncontract MyERC20Token {\r\n    string public name = \"BiWon Coin\";\r\n    string public symbol = \"BiWon\";\r\n    uint8 public decimals = 0; // 소수점 없이 정수(1,000개)로 깔끔하게 표시\r\n    uint256 public totalSupply = 1000;\r\n\r\n    mapping(address => uint256) public balanceOf; // 메타마스크가 조회하는 표준 이름\r\n    event Transfer(address indexed from, address indexed to, uint256 value);\r\n\r\n    constructor() {\r\n        balanceOf[msg.sender] = totalSupply;\r\n        emit Transfer(address(0), msg.sender, totalSupply);\r\n    }\r\n\r\n    function transfer(address _to, uint256 _amount) public returns (bool) {\r\n        require(balanceOf[msg.sender] >= _amount, \"Not enough balance!\");\r\n        balanceOf[msg.sender] -= _amount;\r\n        balanceOf[_to] += _amount;\r\n        emit Transfer(msg.sender, _to, _amount);\r\n        return true;\r\n    }\r\n}",
+        "file": "2026 핀테크 전공/1202/bw3.sol"
+      }
+    }
+  }
+}
